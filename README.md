@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=200&section=header&text=Rudransh%20Khare&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%20Engineering&descAlignY=60&descSize=16" width="100%" alt="Rudransh Khare profile banner"/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Exploring+Agentic+AI+%26+LangGraph;Solving+DSA+Problems+with+Java;Turning+Ideas+Into+Working+Products" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Applications;Exploring+Agentic+AI+%26+LangGraph;Solving+DSA+Problems+with+Java;Seeking+SDE+Internship+%2F+Entry-Level+Roles" alt="Animated introduction"/>
 </a>
 
 <br/>
@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=kharerudransh&label=PROFILE+VIEWS&color=238636&style=for-the-badge" alt="Profile views"/>
 </a>
 <a href="https://leetcode.com/u/rudranshkhare/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/LeetCode-300%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode, 300+ problems solved"/>
 </a>
 <a href="https://www.linkedin.com/in/rudransh-khare-55558233a/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -25,7 +25,7 @@
 
 <br/><br/>
 
-**Engineering practical solutions with Full-Stack Development, AI and DSA.**
+**Final-year CSE student building full-stack and LLM-powered products, end to end.**
 
 </div>
 
@@ -35,18 +35,18 @@
 
 ```text
 Name       : Rudransh Khare
-Education  : B.Tech CSE, JSS Academy of Technical Education
-Focus      : Software Development & Full-Stack Engineering
+Education  : B.Tech CSE (2023-2027), JSS Academy of Technical Education, Noida
+Focus      : Full-Stack Development & Generative AI
 Languages  : Java, JavaScript, TypeScript, Python
 Interests  : Backend Systems, Agentic AI, Generative AI
+Status     : Open to SDE internship / entry-level roles
 Mindset    : Learn → Build → Debug → Improve
 ```
 
-- Building full-stack applications using the MERN stack.
-- Exploring AI agents, tool calling, LangChain and LangGraph.
-- Practicing Data Structures and Algorithms using Java.
+- Built and deployed full-stack applications with the MERN stack, including secure auth and payments.
+- Building AI agents with tool calling, LangChain and LangGraph.
+- 300+ DSA problems solved on LeetCode in Java.
 - Interested in backend engineering, system design and scalable applications.
-- Open to software development opportunities and meaningful collaborations.
 
 ---
 
@@ -60,19 +60,19 @@ Mindset    : Learn → Build → Debug → Improve
 
 ### Frontend Engineering
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,redux&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=react,html,css,redux,threejs&theme=dark" alt="Frontend technologies"/>
 
 ### Backend & Databases
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&theme=dark" alt="Backend technologies and databases"/>
 
-### AI & Developer Tools
+### Tools & Deployment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,npm&theme=dark" alt="Developer tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" alt="Developer tools"/>
 
 </div>
 
-**AI ecosystem:** Google Gemini · LangChain · LangGraph · RAG · MediaPipe
+**AI ecosystem:** Google Gemini · LangChain · LangGraph · Groq · Cohere · MediaPipe
 
 ---
 
@@ -95,22 +95,26 @@ Mindset    : Learn → Build → Debug → Improve
 </a>
 </div>
 
-A full-stack fashion marketplace with dedicated buyer and seller experiences.
+A full-stack fashion marketplace with dedicated buyer and seller experiences and real payments.
 
 **Highlights**
 
 - Separate Buyer and Seller dashboards with protected routes and role-based redirects.
 - JWT authentication using HttpOnly cookies, bcrypt and Google OAuth 2.0.
 - Email verification and password reset using Nodemailer.
-- Zod-based API request validation.
+- Server-priced cart built with MongoDB aggregation pipelines, so totals never come from client input.
+- Razorpay checkout with server-calculated amounts.
 - Product variants with size, color, individual pricing, stock and multiple images.
 - Cloud image uploads through Multer and ImageKit CDN.
 
-**Technologies:** React, Redux Toolkit, Node.js, Express, MongoDB, Passport.js, JWT, Zod
+**Technologies:** React, Redux Toolkit, Node.js, Express, MongoDB, Passport.js, JWT, Razorpay, Three.js
 
 <div align="center">
 <a href="https://github.com/kharerudransh/CLOTHINGG">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-238636?style=for-the-badge&logo=github&logoColor=white" alt="Clothingg source code"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-238636?style=for-the-badge&logo=github&logoColor=white" alt="Clothingg source code"/>
+</a>
+<a href="https://clothingg-dun.vercel.app">
+<img src="https://img.shields.io/badge/LIVE_DEMO-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Clothingg live demo"/>
 </a>
 </div>
 
@@ -131,11 +135,11 @@ A conversational AI agent that selects tools and performs actions based on natur
 **Highlights**
 
 - Integrated Google Gemini with LangChain for agentic workflows.
-- Built tools for email dispatch, weather, web search and train/flight tracking.
-- Implemented JWT authentication with Redis-backed token blacklisting.
-- Used MongoDB Atlas for data persistence.
-- Added WebSocket-based real-time communication and Three.js visuals.
-- Deployed frontend and backend separately.
+- 4 custom tools: email dispatch, live weather, web search and train/flight tracking.
+- JWT authentication with Redis-backed token blacklisting.
+- MongoDB Atlas for data persistence.
+- WebSocket-based real-time communication and Three.js visuals.
+- Frontend and backend deployed separately.
 
 **Technologies:** React, Node.js, Express, MongoDB Atlas, LangChain, Gemini, Redis
 
@@ -167,17 +171,19 @@ An AI evaluation platform that compares two model responses and uses a third jud
 **Highlights**
 
 - Generates independent responses using Groq and Cohere.
-- Evaluates responses through a dedicated judge model.
-- Produces criteria-based scores and reasoning, including constraint adherence and accuracy.
-- Orchestrates multi-agent evaluation using LangGraph state graphs.
-- Implements JWT authentication with a Node.js and TypeScript backend.
-- Features a responsive React interface with an interactive canvas-based UI.
+- Scores them with a dedicated judge model, returning criteria-based reasoning (constraint adherence, accuracy).
+- Orchestrates the multi-agent pipeline with LangGraph state graphs, moving on from linear LangChain chains.
+- JWT authentication on a Node.js and TypeScript backend.
+- Responsive React interface with an interactive canvas-based UI.
 
 **Technologies:** React, Node.js, TypeScript, LangGraph, Groq, Cohere, MongoDB
 
 <div align="center">
 <a href="https://github.com/kharerudransh?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-238636?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-238636?style=for-the-badge&logo=github&logoColor=white" alt="AIVerdict source code"/>
+</a>
+<a href="https://ai-verdict-five.vercel.app/">
+<img src="https://img.shields.io/badge/LIVE_DEMO-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="AIVerdict live demo"/>
 </a>
 </div>
 
@@ -197,19 +203,51 @@ A personalized music application that analyzes facial expressions in real time a
 
 **Highlights**
 
-- Tracks facial landmarks using Google MediaPipe Face Landmarker.
+- Tracks facial landmarks with Google MediaPipe Face Landmarker.
 - Processes 52 blendshape scores per frame in the browser.
 - Connects facial-expression analysis to mood-based song recommendations.
-- Implements JWT authentication using HttpOnly cookies.
-- Uses Redis-backed token blacklisting for logout.
+- JWT authentication using HttpOnly cookies, with Redis-backed token blacklisting for logout.
 - Extracts song metadata with `node-id3` and stores audio and cover images using ImageKit.
-- Uses MongoDB aggregation for mood-based playback.
+- MongoDB aggregation for mood-based playback.
 
 **Technologies:** React, Node.js, Express, MongoDB, Redis, MediaPipe, ImageKit
 
 <div align="center">
 <a href="https://github.com/kharerudransh/Moodify">
-<img src="https://img.shields.io/badge/VIEW_SOURCE-238636?style=for-the-badge&logo=github&logoColor=white" alt="Moodify source code"/>
+<img src="https://img.shields.io/badge/SOURCE_CODE-238636?style=for-the-badge&logo=github&logoColor=white" alt="Moodify source code"/>
+</a>
+</div>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3 align="center">📄 SkillGapStudio</h3>
+
+<div align="center">
+<strong>AI Resume Analyzer & Interview Prep</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Gemini-Structured_Output-58A6FF?style=flat-square" alt="Gemini structured output"/>
+<img src="https://img.shields.io/badge/MERN-Full_Stack-238636?style=flat-square" alt="MERN stack"/>
+</div>
+
+Compares a resume against a job description and gives candidates specific skill gaps, a prep plan and a tailored resume.
+
+**Highlights**
+
+- Gemini structured output validated with Zod, returning a fit score, severity-ranked skill gaps, interview questions and a 7-day prep plan.
+- PDFs parsed in memory with Multer and pdf-parse, so nothing is written to disk.
+- Job-targeted resume generator that rewrites the resume for a pasted job description using only the candidate's existing details, then renders an A4 PDF with Puppeteer.
+
+**Technologies:** React, Node.js, Express, MongoDB, Gemini, Zod, Puppeteer
+
+<div align="center">
+<a href="https://github.com/kharerudransh?tab=repositories">
+<img src="https://img.shields.io/badge/SOURCE_CODE-238636?style=for-the-badge&logo=github&logoColor=white" alt="SkillGapStudio source code"/>
+</a>
+<a href="https://skill-gap-studio.vercel.app">
+<img src="https://img.shields.io/badge/LIVE_DEMO-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="SkillGapStudio live demo"/>
 </a>
 </div>
 
@@ -253,11 +291,9 @@ A personalized music application that analyzes facial expressions in real time a
 
 ## `05` — Achievements & Progress
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=kharerudransh&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=2&column=4" width="100%" alt="GitHub profile trophies"/>
-
-</div>
+- Solved **300+ DSA problems** on [LeetCode](https://leetcode.com/u/rudranshkhare/) in Java.
+- Certified: [Decode Java with DSA](https://cdn.pwskills.com/learn/certificates/edcc2c89-49eb-44a0-ba7c-e7ca9068078e.pdf) (PW Skills) and [Generative AI](https://coderarmy.in/certificate/verify/e100432a-de74-475b-91bc-a1f90ea5b90c) (Coder Army).
+- Photography Head, Photography Society at JSSATE.
 
 **Current focus**
 
