@@ -9,7 +9,10 @@
 </a>
 
 <br/>
-
+<a href="https://rudransh-khare.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_Site-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website"/>
+</a> 
+<br/>
 <a href="https://github.com/kharerudransh">
   <img src="https://komarev.com/ghpvc/?username=kharerudransh&label=PROFILE+VIEWS&color=238636&style=for-the-badge" alt="Profile views"/>
 </a>
